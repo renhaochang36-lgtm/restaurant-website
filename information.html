@@ -12,7 +12,7 @@
     <div class="header-inner">
       <div class="brand">
         <h1>經典風味餐廳</h1>
-        <p>網站架構與程式技術介紹</p>
+        <p>網站架構與程式技術應用彙整</p>
       </div>
       <nav class="nav-links">
         <a href="index.html">線上點餐</a>
@@ -30,23 +30,27 @@
     </section>
 
     <section class="info-card">
-      <h2>核心程式技術</h2>
+      <h2>特殊技術與網頁應用位置對照</h2>
       <ul class="feature-list">
         <li>
-          <strong>HTML5 語意化結構：</strong>
-          使用 <code>&lt;header&gt;</code>、<code>&lt;nav&gt;</code>、<code>&lt;main&gt;</code>、<code>&lt;section&gt;</code> 與 <code>&lt;aside&gt;</code> 劃分頁面區塊，搭配表單元件（<code>&lt;input&gt;</code>、<code>&lt;textarea&gt;</code>）處理桌號與備註輸入。
+          <strong>JavaScript 陣列篩選（Array.prototype.filter）：</strong>
+          透過條件過濾菜單資料陣列，點擊分類按鈕時即時切換顯示「超值套餐」、「單點主餐」、「精緻小點」或「特調飲品」。
+          <a href="index.html#categoryBar" style="color: #d35400; font-weight: bold;">[前往查看應用位置：分類篩選列]</a>
         </li>
         <li>
-          <strong>CSS3 排版與響應式設計（RWD）：</strong>
-          運用 CSS Grid 建立主菜單與購物車的雙欄版面，並以 Flexbox 處理導覽列與分類按鈕對齊；結合 <code>position: sticky</code> 讓購物車隨捲動固定，並透過 <code>@media (max-width: 768px)</code> 在手機螢幕自動切換為單欄排版。
+          <strong>CSS Grid 響應式排版與 DOM 動態渲染：</strong>
+          使用 <code>grid-template-columns: repeat(auto-fill, minmax(230px, 1fr))</code> 搭配 <code>document.createElement()</code>，自動依照螢幕寬度排列餐點卡片並動態載入圖片與價格。
+          <a href="index.html#menuGrid" style="color: #d35400; font-weight: bold;">[前往查看應用位置：菜單卡片區]</a>
         </li>
         <li>
-          <strong>JavaScript (ES6+) 動態互動：</strong>
-          以陣列物件（<code>menuData</code>）集中管理菜單資料，透過 <code>Array.prototype.filter()</code> 實作分類篩選；利用物件雜湊結構管理購物車狀態（<code>cart</code>），並透過 DOM 操作（<code>createElement</code>、<code>innerHTML</code>）即時渲染畫面與計算總金額。
+          <strong>物件狀態管理與即時金額計算（購物車系統）：</strong>
+          利用 JavaScript 物件（<code>cart</code>）追蹤各餐點的選購數量，支援即時增減與移除項目，並透過 <code>position: sticky</code> 讓購物車隨捲動固定於畫面右側。
+          <a href="index.html#cartItems" style="color: #d35400; font-weight: bold;">[前往查看應用位置：點餐清單區]</a>
         </li>
         <li>
-          <strong>事件驅動與表單驗證：</strong>
-          綁定按鈕點擊事件處理餐點新增、數量加減與移除，送出訂單前檢查必填欄位與購物車狀態，防止送出空白訂單。
+          <strong>HTML5 表單限制與前端防呆驗證：</strong>
+          使用 <code>&lt;select&gt;</code> 下拉式選單嚴格限制桌號與外帶選項，避免輸入無效格式；並在送出前檢查必填欄位與購物車狀態，防止送出空白訂單。
+          <a href="index.html#tableNumber" style="color: #d35400; font-weight: bold;">[前往查看應用位置：桌號選擇與結帳表單]</a>
         </li>
       </ul>
     </section>
@@ -60,7 +64,7 @@
         </tr>
         <tr>
           <th>information.html</th>
-          <td>本站介紹頁面，說明網站開發所使用的前端程式技術與系統架構。</td>
+          <td>獨立技術介紹頁面，彙整本網站使用的前端程式技術並連結至目標網頁的應用位置。</td>
         </tr>
         <tr>
           <th>style.css</th>
