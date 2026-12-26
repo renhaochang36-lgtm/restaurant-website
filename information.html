@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>技術介紹 - 經典風味餐廳</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>經典風味餐廳</h1>
+        <p>網站架構與程式技術介紹</p>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">線上點餐</a>
+        <a href="information.html" class="active">本站介紹</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="info-container">
+    <section class="info-card">
+      <h2>專案開發概述</h2>
+      <p>
+        本網站為純前端靜態網頁專案，採用標準的「結構、樣式、邏輯分離」架構設計，不依賴任何外部框架即可在瀏覽器獨立運作，並透過 GitHub Pages 完成靜態網站部署。
+      </p>
+    </section>
+
+    <section class="info-card">
+      <h2>核心程式技術</h2>
+      <ul class="feature-list">
+        <li>
+          <strong>HTML5 語意化結構：</strong>
+          使用 <code>&lt;header&gt;</code>、<code>&lt;nav&gt;</code>、<code>&lt;main&gt;</code>、<code>&lt;section&gt;</code> 與 <code>&lt;aside&gt;</code> 劃分頁面區塊，搭配表單元件（<code>&lt;input&gt;</code>、<code>&lt;textarea&gt;</code>）處理桌號與備註輸入。
+        </li>
+        <li>
+          <strong>CSS3 排版與響應式設計（RWD）：</strong>
+          運用 CSS Grid 建立主菜單與購物車的雙欄版面，並以 Flexbox 處理導覽列與分類按鈕對齊；結合 <code>position: sticky</code> 讓購物車隨捲動固定，並透過 <code>@media (max-width: 768px)</code> 在手機螢幕自動切換為單欄排版。
+        </li>
+        <li>
+          <strong>JavaScript (ES6+) 動態互動：</strong>
+          以陣列物件（<code>menuData</code>）集中管理菜單資料，透過 <code>Array.prototype.filter()</code> 實作分類篩選；利用物件雜湊結構管理購物車狀態（<code>cart</code>），並透過 DOM 操作（<code>createElement</code>、<code>innerHTML</code>）即時渲染畫面與計算總金額。
+        </li>
+        <li>
+          <strong>事件驅動與表單驗證：</strong>
+          綁定按鈕點擊事件處理餐點新增、數量加減與移除，送出訂單前檢查必填欄位與購物車狀態，防止送出空白訂單。
+        </li>
+      </ul>
+    </section>
+
+    <section class="info-card">
+      <h2>專案檔案架構</h2>
+      <table class="info-table">
+        <tr>
+          <th>index.html</th>
+          <td>主頁面結構，負責載入導覽列、分類按鈕、菜單容器與購物車表單。</td>
+        </tr>
+        <tr>
+          <th>information.html</th>
+          <td>本站介紹頁面，說明網站開發所使用的前端程式技術與系統架構。</td>
+        </tr>
+        <tr>
+          <th>style.css</th>
+          <td>全站共用樣式表，定義配色系統、卡片陰影、Grid/Flex 佈局與 RWD 斷點。</td>
+        </tr>
+        <tr>
+          <th>script.js</th>
+          <td>核心邏輯模組，包含菜單資料陣列、分類篩選函式、購物車狀態管理與結帳處理。</td>
+        </tr>
+        <tr>
+          <th>GitHub Pages</th>
+          <td>作為靜態網頁託管平台，將 GitHub 儲存庫的 <code>main</code> 分支自動發布為公開網址。</td>
+        </tr>
+      </table>
+
+      <div class="back-action">
+        <a href="index.html" class="back-btn">返回線上點餐系統</a>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

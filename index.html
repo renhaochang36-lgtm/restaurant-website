@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上點餐 - 經典風味餐廳</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>經典風味餐廳</h1>
+        <p>線上點餐系統</p>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">線上點餐</a>
+        <a href="information.html">本站介紹</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="category-bar" id="categoryBar">
+        <button class="cat-btn active" onclick="filterMenu('all', this)">全部餐點</button>
+        <button class="cat-btn" onclick="filterMenu('combo', this)">超值套餐</button>
+        <button class="cat-btn" onclick="filterMenu('main', this)">單點主餐</button>
+        <button class="cat-btn" onclick="filterMenu('side', this)">精緻小點</button>
+        <button class="cat-btn" onclick="filterMenu('drink', this)">特調飲品</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <h2>點餐清單</h2>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-msg">尚未選擇任何餐點</div>
+      </div>
+
+      <div class="order-form">
+        <div class="form-group">
+          <label for="tableNumber">桌號 / 用餐方式</label>
+          <select id="tableNumber">
+            <option value="">-- 請選擇桌號或外帶 --</option>
+            <option value="外帶">外帶</option>
+            <option value="A1">內用 - A1 桌</option>
+            <option value="A2">內用 - A2 桌</option>
+            <option value="A3">內用 - A3 桌</option>
+            <option value="B1">內用 - B1 桌</option>
+            <option value="B2">內用 - B2 桌</option>
+            <option value="B3">內用 - B3 桌</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="orderNote">備註（選填）</label>
+          <textarea id="orderNote" rows="2" placeholder="例如：不要蔥、去冰"></textarea>
+        </div>
+
+        <div class="total-row">
+          <span>總金額</span>
+          <span id="totalPrice">NT$ 0</span>
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn" onclick="submitOrder()" disabled>
+          送出訂單
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
